@@ -1,10 +1,8 @@
-\subsection{Informação Mútua}\label{sec:infmutua}
+# Informação Mútua
 
 Informação mútua é a medida do conjunto de informações que uma variável têm sobre outra variável.
 
-A escolha desse método deve-se a característica estatística das variáveis descritas na seção~\ref{sec:var_dis}, como será visto na seção~\ref{cap:resultados}, essas variáveis não são Gaussianas, portanto, existem dependências de ordens superiores que não podem ser percebidas utilizando a análise de correlação.
-
-\subsubsection{Entropia}\label{sec:entropia}
+## Entropia
 
 Primeiro iremos introduzir o conceito de entropia, que é a medida da incerteza de uma variável randômica. Dado uma variável discreta randômica X, com M símbolos diferentes e estatisticamente independentes, e se quando o símbolo de ordem j for transmitido a informação transportada for ${I_j} =  - {\log _b}{P_j}$, nossa entropia associada aos M símbolos da fonte X será a média ponderada das auto-informações de cada símbolo.
 
