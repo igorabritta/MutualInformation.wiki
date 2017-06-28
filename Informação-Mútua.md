@@ -4,7 +4,7 @@ Informação mútua é a medida do conjunto de informações que uma variável t
 
 ## Entropia
 
-Primeiro iremos introduzir o conceito de entropia, que é a medida da incerteza de uma variável randômica. Dado uma variável discreta randômica X, com M símbolos diferentes e estatisticamente independentes, e se quando o símbolo de ordem j for transmitido a informação transportada for ${I_j} =  - {\log _b}{P_j}$, nossa entropia associada aos M símbolos da fonte X será a média ponderada das auto-informações de cada símbolo.
+Primeiro iremos introduzir o conceito de entropia, que é a medida da incerteza de uma variável randômica. Dado uma variável discreta randômica X, com M símbolos diferentes e estatisticamente independentes, e se quando o símbolo de ordem j for transmitido a informação transportada for , nossa entropia associada aos M símbolos da fonte X será a média ponderada das auto-informações de cada símbolo.
 
 Definição: A entropia $H\left( X \right)$ de uma variável randômica discreta é definida como \cite{cover2012elements}:
 
@@ -129,3 +129,6 @@ Como,
 \end{equation}
 
 Para, $I\left( {X;Y} \right) = 0$ $\rightarrow$ $P\left( x \right) = P\left( {x|y} \right)$ e $P\left( y \right) = P\left( {y|x} \right)$, ocorrendo somente quando x e y são estatisticamente independentes.
+***
+
+***
